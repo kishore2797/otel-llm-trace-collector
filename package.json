@@ -1,0 +1,27 @@
+{
+  "name": "otel-llm-trace-collector",
+  "version": "1.0.0",
+  "description": "Zero-dependency OTLP-style GenAI trace & span collector with bounded ring buffer, p50/p95 latency, token usage, and USD cost analytics.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "opentelemetry",
+    "otlp",
+    "llm",
+    "genai",
+    "tracing",
+    "observability",
+    "zero-dependency"
+  ],
+  "license": "MIT"
+}
